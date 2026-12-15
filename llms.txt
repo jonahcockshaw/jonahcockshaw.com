@@ -8,7 +8,6 @@
 
 ## Work
 - [My GHL Coach](https://myghlcoach.com/): HighLevel implementation, automation and coaching
-- [BuildSystems.io](https://buildsystems.io/): custom CRM and systems builds for businesses
 
 ## Background
 - Founded his first agency, FitMedia, in 2016 and ran it until 2024
