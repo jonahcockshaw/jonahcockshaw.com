@@ -4,7 +4,7 @@
 
 ## About
 - [Jonah Cockshaw](https://jonahcockshaw.com/): who he is, what he does, where to find him
-- [Newsletter](https://newsletter.jonahcockshaw.com): weekly-ish emails on systems and running an agency
+- [Newsletter](https://newsletter.jonahcockshaw.com): emails on systems, business and running an agency
 
 ## Work
 - [My GHL Coach](https://myghlcoach.com/): HighLevel implementation, automation and coaching
